@@ -1,0 +1,120 @@
+{
+  "calibration_size": [
+    640,
+    360
+  ],
+  "directions": [
+    {
+      "name": "NORTHBOUND",
+      "vector": [
+        [
+          25.0,
+          190.0
+        ],
+        [
+          180.0,
+          70.0
+        ]
+      ],
+      "x_range": [
+        0,
+        220
+      ]
+    },
+    {
+      "name": "SOUTHBOUND",
+      "vector": [
+        [
+          320.0,
+          110.0
+        ],
+        [
+          450.0,
+          340.0
+        ]
+      ],
+      "x_range": [
+        200,
+        640
+      ]
+    }
+  ],
+  "directions_norm": [
+    {
+      "name": "NORTHBOUND",
+      "vector": [
+        [
+          0.0390625,
+          0.5277777777777778
+        ],
+        [
+          0.28125,
+          0.19444444444444445
+        ]
+      ],
+      "x_range": [
+        0.0,
+        0.34375
+      ]
+    },
+    {
+      "name": "SOUTHBOUND",
+      "vector": [
+        [
+          0.5,
+          0.3055555555555556
+        ],
+        [
+          0.703125,
+          0.9444444444444444
+        ]
+      ],
+      "x_range": [
+        0.3125,
+        1.0
+      ]
+    }
+  ],
+  "direction": [
+    [
+      25.0,
+      190.0
+    ],
+    [
+      180.0,
+      70.0
+    ]
+  ],
+  "direction_norm": [
+    [
+      0.0390625,
+      0.5277777777777778
+    ],
+    [
+      0.28125,
+      0.19444444444444445
+    ]
+  ],
+  "center_line": [],
+  "center_line_norm": [],
+  "zones": [],
+  "zones_norm": [],
+  "drive_side": "left",
+  "line_type": "broken",
+  "two_way": true,
+  "lane_traffic": false,
+  "auto_direction": true,
+  "max_lat_factor": 2.0,
+  "params": {
+    "min_track_time_s": 0.5,
+    "min_overlap_time_s": 0.4,
+    "margin": 10,
+    "side_min": 18,
+    "max_lateral": 120,
+    "cutin_lat": 15,
+    "safe_gap": 50,
+    "stitch_gap_s": 0.5,
+    "stitch_dist": 50,
+    "min_confidence": 0.0
+  }
+}

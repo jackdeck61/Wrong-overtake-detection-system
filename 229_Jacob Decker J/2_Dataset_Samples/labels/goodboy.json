@@ -1,0 +1,269 @@
+[
+  {
+    "frame": 0,
+    "time_s": 0.0,
+    "overtaker": "4",
+    "overtaken": "10",
+    "side": "RIGHT",
+    "type": "legal",
+    "violations": []
+  },
+  {
+    "frame": 36,
+    "time_s": 1.2,
+    "overtaker": "15",
+    "overtaken": "5",
+    "side": "RIGHT",
+    "type": "legal",
+    "violations": []
+  },
+  {
+    "frame": 46,
+    "time_s": 1.53,
+    "overtaker": "55",
+    "overtaken": "20",
+    "side": "RIGHT",
+    "type": "legal",
+    "violations": []
+  },
+  {
+    "frame": 76,
+    "time_s": 2.53,
+    "overtaker": "15",
+    "overtaken": "3",
+    "side": "RIGHT",
+    "type": "legal",
+    "violations": []
+  },
+  {
+    "frame": 129,
+    "time_s": 4.3,
+    "overtaker": "10",
+    "overtaken": "5",
+    "side": "RIGHT",
+    "type": "legal",
+    "violations": []
+  },
+  {
+    "frame": 171,
+    "time_s": 5.7,
+    "overtaker": "243",
+    "overtaken": "11",
+    "side": "RIGHT",
+    "type": "legal",
+    "violations": []
+  },
+  {
+    "frame": 255,
+    "time_s": 8.5,
+    "overtaker": "12",
+    "overtaken": "253",
+    "side": "RIGHT",
+    "type": "legal",
+    "violations": []
+  },
+  {
+    "frame": 273,
+    "time_s": 9.1,
+    "overtaker": "253",
+    "overtaken": "464",
+    "side": "RIGHT",
+    "type": "legal",
+    "violations": []
+  },
+  {
+    "frame": 286,
+    "time_s": 9.53,
+    "overtaker": "511",
+    "overtaken": "464",
+    "side": "RIGHT",
+    "type": "legal",
+    "violations": []
+  },
+  {
+    "frame": 298,
+    "time_s": 9.93,
+    "overtaker": "603",
+    "overtaken": "534",
+    "side": "RIGHT",
+    "type": "legal",
+    "violations": []
+  },
+  {
+    "frame": 340,
+    "time_s": 11.33,
+    "overtaker": "418",
+    "overtaken": "534",
+    "side": "RIGHT",
+    "type": "legal",
+    "violations": []
+  },
+  {
+    "frame": 352,
+    "time_s": 11.73,
+    "overtaker": "419",
+    "overtaken": "464",
+    "side": "RIGHT",
+    "type": "legal",
+    "violations": []
+  },
+  {
+    "frame": 391,
+    "time_s": 13.03,
+    "overtaker": "418",
+    "overtaken": "464",
+    "side": "RIGHT",
+    "type": "legal",
+    "violations": []
+  },
+  {
+    "frame": 397,
+    "time_s": 13.23,
+    "overtaker": "649",
+    "overtaken": "781",
+    "side": "RIGHT",
+    "type": "legal",
+    "violations": []
+  },
+  {
+    "frame": 407,
+    "time_s": 13.57,
+    "overtaker": "506",
+    "overtaken": "649",
+    "side": "RIGHT",
+    "type": "legal",
+    "violations": []
+  },
+  {
+    "frame": 419,
+    "time_s": 13.97,
+    "overtaker": "534",
+    "overtaken": "464",
+    "side": "RIGHT",
+    "type": "legal",
+    "violations": []
+  },
+  {
+    "frame": 426,
+    "time_s": 14.2,
+    "overtaker": "506",
+    "overtaken": "505",
+    "side": "RIGHT",
+    "type": "legal",
+    "violations": []
+  },
+  {
+    "frame": 442,
+    "time_s": 14.73,
+    "overtaker": "649",
+    "overtaken": "505",
+    "side": "RIGHT",
+    "type": "legal",
+    "violations": []
+  },
+  {
+    "frame": 483,
+    "time_s": 16.1,
+    "overtaker": "897",
+    "overtaken": "790",
+    "side": "RIGHT",
+    "type": "legal",
+    "violations": []
+  },
+  {
+    "frame": 483,
+    "time_s": 16.1,
+    "overtaker": "942",
+    "overtaken": "790",
+    "side": "RIGHT",
+    "type": "legal",
+    "violations": []
+  },
+  {
+    "frame": 531,
+    "time_s": 17.7,
+    "overtaker": "1061",
+    "overtaken": "790",
+    "side": "RIGHT",
+    "type": "legal",
+    "violations": []
+  },
+  {
+    "frame": 531,
+    "time_s": 17.7,
+    "overtaker": "1063",
+    "overtaken": "790",
+    "side": "RIGHT",
+    "type": "legal",
+    "violations": []
+  },
+  {
+    "frame": 552,
+    "time_s": 18.4,
+    "overtaker": "1095",
+    "overtaken": "790",
+    "side": "RIGHT",
+    "type": "legal",
+    "violations": []
+  },
+  {
+    "frame": 612,
+    "time_s": 20.4,
+    "overtaker": "1122",
+    "overtaken": "790",
+    "side": "RIGHT",
+    "type": "legal",
+    "violations": []
+  },
+  {
+    "frame": 646,
+    "time_s": 21.53,
+    "overtaker": "1174",
+    "overtaken": "790",
+    "side": "RIGHT",
+    "type": "legal",
+    "violations": []
+  },
+  {
+    "frame": 647,
+    "time_s": 21.57,
+    "overtaker": "1244",
+    "overtaken": "790",
+    "side": "RIGHT",
+    "type": "legal",
+    "violations": []
+  },
+  {
+    "frame": 657,
+    "time_s": 21.9,
+    "overtaker": "1172",
+    "overtaken": "856",
+    "side": "LEFT",
+    "type": "violation",
+    "violations": [
+      "WRONG_SIDE_OVERTAKE"
+    ]
+  },
+  {
+    "frame": 678,
+    "time_s": 22.6,
+    "overtaker": "1216",
+    "overtaken": "907",
+    "side": "LEFT",
+    "type": "violation",
+    "violations": [
+      "WRONG_SIDE_OVERTAKE"
+    ]
+  },
+  {
+    "frame": 697,
+    "time_s": 23.23,
+    "overtaker": "972",
+    "overtaken": "856",
+    "side": "LEFT",
+    "type": "violation",
+    "violations": [
+      "WRONG_SIDE_OVERTAKE"
+    ]
+  }
+]

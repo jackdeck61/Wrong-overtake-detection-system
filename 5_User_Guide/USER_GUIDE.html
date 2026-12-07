@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Guide - Wrong Overtake Detection System | Project 229</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card-bg: #1e293b;
+      --accent: #38bdf8;
+      --accent-hover: #0ea5e9;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --border: #334155;
+      --success: #22c55e;
+      --warning: #f59e0b;
+      --danger: #ef4444;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      margin: 0;
+      padding: 40px 20px;
+    }
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    header {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 30px;
+      margin-bottom: 30px;
+      box-shadow: 0 4px 6px -1px rgba(0,0,0,0.2);
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 9999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-right: 8px;
+    }
+    .badge-primary { background: rgba(56, 189, 248, 0.2); color: var(--accent); }
+    .badge-success { background: rgba(34, 197, 94, 0.2); color: var(--success); }
+    h1 { margin: 15px 0 10px; font-size: 2rem; }
+    h2 { font-size: 1.4rem; border-bottom: 2px solid var(--border); padding-bottom: 8px; margin-top: 35px; color: var(--accent); }
+    h3 { font-size: 1.1rem; color: #e2e8f0; margin-top: 25px; }
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 24px;
+      margin-bottom: 25px;
+    }
+    pre {
+      background: #090d16;
+      border: 1px solid var(--border);
+      padding: 16px;
+      border-radius: 8px;
+      overflow-x: auto;
+      color: #38bdf8;
+      font-family: "Cascadia Code", Consolas, Monaco, monospace;
+      font-size: 0.95rem;
+    }
+    code {
+      font-family: "Cascadia Code", Consolas, Monaco, monospace;
+      background: rgba(255,255,255,0.1);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+      background: var(--card-bg);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    th, td {
+      padding: 12px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+    th {
+      background: #111827;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    tr:hover { background: rgba(255,255,255,0.02); }
+    .color-swatch {
+      display: inline-block;
+      width: 14px;
+      height: 14px;
+      border-radius: 3px;
+      margin-right: 8px;
+      vertical-align: middle;
+    }
+    .swatch-red { background: #ef4444; }
+    .swatch-orange { background: #f97316; }
+    .swatch-blue { background: #3b82f6; }
+    .swatch-green { background: #22c55e; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge badge-primary">Course Evaluation Project</span>
+      <span class="badge badge-success">Project ID: 229</span>
+      <h1>Wrong Overtaking & Traffic Violation Detection System</h1>
+      <p style="color: var(--text-muted); margin: 0;">
+        <strong>Team Leader:</strong> Jacob Decker J (25BCE0070) &nbsp;|&nbsp;
+        <strong>Framework:</strong> Indian Motor Vehicles Act 1988 & Rules of the Road 1989 &nbsp;|&nbsp;
+        <strong>Date:</strong> November 03, 2026
+      </p>
+    </header>
+
+    <div class="card">
+      <h2>🚀 Quick 3-Step Execution</h2>
+      <p>Follow these quick commands to test and verify the entire system in under 2 minutes:</p>
+      
+      <h3>1. Navigate to Source Directory</h3>
+      <pre><code>cd "1_Source_Code"</code></pre>
+
+      <h3>2. Run Unit Tests (17/17 Passing)</h3>
+      <pre><code>python test_rules.py</code></pre>
+
+      <h3>3. Run Batch Benchmark Evaluation</h3>
+      <pre><code>python evaluate.py --from_tracks</code></pre>
+
+      <h3>4. Run Full Pipeline on Video</h3>
+      <pre><code>python main.py ../2_Dataset_Samples/clips/superb.mp4 --config config.json</code></pre>
+    </div>
+
+    <div class="card">
+      <h2>📊 Key Performance Metrics</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Evaluation Metric</th>
+            <th>Baseline (Before)</th>
+            <th>LOOCV Held-Out (Unseen)</th>
+            <th>Full Dataset Evaluation</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Precision</strong></td>
+            <td>78.9%</td>
+            <td><strong style="color:var(--success)">81.4%</strong></td>
+            <td><strong>83.5%</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Recall</strong></td>
+            <td>20.3%</td>
+            <td><strong style="color:var(--success)">90.9%</strong></td>
+            <td><strong>92.2%</strong></td>
+          </tr>
+          <tr>
+            <td><strong>F1 Score</strong></td>
+            <td>32.3%</td>
+            <td><strong style="color:var(--success)">85.9%</strong></td>
+            <td><strong>87.7%</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Label Accuracy</strong></td>
+            <td>100.0%</td>
+            <td><strong style="color:var(--success)">92.9%</strong></td>
+            <td><strong>87.3%</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Missed Dangerous Violations</strong></td>
+            <td>-</td>
+            <td><strong style="color:var(--success)">0 (Zero Missed)</strong></td>
+            <td><strong style="color:var(--success)">0 (Zero Missed)</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>🎨 Visual Color Legend in Annotated Video</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Color</th>
+            <th>Bounding Box Label</th>
+            <th>Traffic Engineering Meaning</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="color-swatch swatch-red"></span><strong>RED</strong></td>
+            <td><code>[VIOLATION]</code></td>
+            <td>Traffic violation detected (wrong side overtake, solid yellow crossing, unsafe cut-in).</td>
+          </tr>
+          <tr>
+            <td><span class="color-swatch swatch-orange"></span><strong>ORANGE</strong></td>
+            <td><code>[LEGAL]</code></td>
+            <td>Lawful overtaking maneuver performed safely on the right side.</td>
+          </tr>
+          <tr>
+            <td><span class="color-swatch swatch-blue"></span><strong>BLUE</strong></td>
+            <td><code>[OVERTAKEN]</code></td>
+            <td>Vehicle being overtaken in the active passing pair.</td>
+          </tr>
+          <tr>
+            <td><span class="color-swatch swatch-green"></span><strong>GREEN</strong></td>
+            <td><code>[TRACK]</code></td>
+            <td>Normal traffic vehicle proceeding along lawful road flow trajectory.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>⚖️ Statutory Legal Mappings (India)</h2>
+      <ul>
+        <li><strong><code>WRONG_SIDE_OVERTAKE</code></strong>: Rules of the Road Regs 1989, Reg. 4 (Passing on left prohibited).</li>
+        <li><strong><code>DIVIDING_LINE_CROSSING</code></strong>: Rules of the Road Reg. 17(2), IRC:35, MV Act s.119 (Crossing continuous solid line).</li>
+        <li><strong><code>OVERTAKE_IN_NO_OVERTAKE_ZONE</code></strong>: Rules of the Road Reg. 6 (Overtaking at junctions, pedestrian crossings).</li>
+        <li><strong><code>WRONG_SIDE_OF_ROAD</code></strong>: Motor Vehicles Act 1988, s.184 (Straying into oncoming lane / dangerous driving).</li>
+        <li><strong><code>UNSAFE_CUT_IN</code></strong>: Rules of the Road Reg. 6/7, MV Act s.184 (Cutting back into lane before gaining safe distance).</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

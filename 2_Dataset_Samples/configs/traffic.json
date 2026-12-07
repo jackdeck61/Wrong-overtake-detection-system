@@ -1,0 +1,70 @@
+{
+  "calibration_size": [
+    720,
+    1280
+  ],
+  "directions": [
+    {
+      "name": "HIGHWAY",
+      "vector": [
+        [
+          600.0,
+          900.0
+        ],
+        [
+          296.0,
+          644.0
+        ]
+      ]
+    }
+  ],
+  "directions_norm": [
+    {
+      "name": "HIGHWAY",
+      "vector": [
+        [
+          0.8333333333333334,
+          0.703125
+        ],
+        [
+          0.4111111111111111,
+          0.503125
+        ]
+      ]
+    }
+  ],
+  "direction": [
+    [
+      600.0,
+      900.0
+    ],
+    [
+      296.0,
+      644.0
+    ]
+  ],
+  "direction_norm": [
+    [
+      0.8333333333333334,
+      0.703125
+    ],
+    [
+      0.4111111111111111,
+      0.503125
+    ]
+  ],
+  "center_line": [],
+  "center_line_norm": [],
+  "zones": [],
+  "zones_norm": [],
+  "drive_side": "left",
+  "line_type": "broken",
+  "two_way": false,
+  "lane_traffic": false,
+  "auto_direction": false,
+  "params": {
+    "min_track_time_s": 0.5,
+    "min_overlap_time_s": 0.4,
+    "min_confidence": 0.0
+  }
+}

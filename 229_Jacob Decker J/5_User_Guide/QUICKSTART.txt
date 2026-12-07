@@ -1,0 +1,58 @@
+================================================================================
+PROJECT 229: WRONG OVERTAKE DETECTION SYSTEM - QUICKSTART GUIDE
+Team Leader: Jacob Decker J (25BCE0070)
+Submission Date: November 03, 2026
+================================================================================
+
+1. INSTALLATION (30 SECONDS)
+-----------------------------
+Open terminal in the project directory:
+$ cd "229_Jacob Decker J/1_Source_Code"
+
+Activate or create virtual environment:
+$ python -m venv venv
+$ .\venv\Scripts\activate   (Windows)
+$ source venv/bin/activate  (Linux/macOS)
+
+Install dependencies:
+$ pip install -r requirements.txt
+
+
+2. RUN UNIT TESTS (10 SECONDS)
+-------------------------------
+$ python test_rules.py
+
+Expected: All 17 unit tests pass (100% success).
+
+
+3. RUN BENCHMARK EVALUATION (15 SECONDS)
+-----------------------------------------
+$ python evaluate.py --from_tracks
+
+Expected:
+Overall F1 Score: 87.7% | Precision: 83.5% | Recall: 92.2% | Missed Violations: 0
+
+
+4. RUN FULL END-TO-END PIPELINE (VIDEO ANALYSIS)
+------------------------------------------------
+$ python main.py ../2_Dataset_Samples/clips/superb.mp4 --config config.json
+
+Expected Outputs Created in 1_Source_Code/output/:
+- annotated.mp4       : Rendered video with bounding boxes and overtake banners.
+- violations.csv      : CSV log with timestamps, vehicles, rules, and law refs.
+- report.html         : Standalone browser report.
+- evidence/           : Violation snapshots and cut video clips.
+
+
+5. LAUNCH WEB DASHBOARD
+-----------------------
+$ streamlit run app.py
+Open http://localhost:8501 in your browser to drag and drop video clips.
+
+
+6. VERIFICATION FILES
+---------------------
+- Execution screen recording: 4_Execution_Proof/execution_recording.mp4
+- Full execution log        : 4_Execution_Proof/terminal_execution.log
+- Project Presentation PPT  : Project_Presentation.pptx (Top-level directory)
+================================================================================

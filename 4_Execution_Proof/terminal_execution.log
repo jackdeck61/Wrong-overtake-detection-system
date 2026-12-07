@@ -1,0 +1,103 @@
+================================================================================
+PROJECT 229: WRONG OVERTAKE DETECTION SYSTEM - EXECUTION VERIFICATION LOG
+Team Leader: Jacob Decker J (25BCE0070)
+Date: November 03, 2026
+================================================================================
+
+>>> STEP 1: RUNNING UNIT TESTS (python test_rules.py)
+1) left pass -> WRONG_SIDE_OVERTAKE
+[{'frame': 33, 'time_s': 1.32, 'overtaker': '2', 'overtaken': '1', 'overtaker_class': 'car', 'side': 'LEFT', 'violations': ['WRONG_SIDE_OVERTAKE'], 'details': [], 'confidence': 1.0, 'speed_overtaker_kmph': None, 'speed_overtaken_kmph': None, 'direction': 'FORWARD'}]
+2) right pass -> legal
+[{'frame': 33, 'time_s': 1.32, 'overtaker': '2', 'overtaken': '1', 'overtaker_class': 'car', 'side': 'RIGHT', 'violations': [], 'details': [], 'confidence': 1.0, 'speed_overtaker_kmph': None, 'speed_overtaken_kmph': None, 'direction': 'FORWARD'}]
+3) right pass crossing solid line at x=530 -> DIVIDING_LINE_CROSSING
+[{'frame': 33, 'time_s': 1.32, 'overtaker': '2', 'overtaken': '1', 'overtaker_class': 'car', 'side': 'RIGHT', 'violations': ['DIVIDING_LINE_CROSSING', 'UNSAFE_CUT_IN'], 'details': [], 'confidence': 1.0, 'speed_overtaker_kmph': None, 'speed_overtaken_kmph': None, 'direction': 'FORWARD'}]
+4) same but BROKEN line -> no line violation (it IS still a cut-in, correctly)
+[{'frame': 33, 'time_s': 1.32, 'overtaker': '2', 'overtaken': '1', 'overtaker_class': 'car', 'side': 'RIGHT', 'violations': ['UNSAFE_CUT_IN'], 'details': [], 'confidence': 1.0, 'speed_overtaker_kmph': None, 'speed_overtaken_kmph': None, 'direction': 'FORWARD'}]
+5) right pass inside a no-overtake zone (junction)
+[{'frame': 33, 'time_s': 1.32, 'overtaker': '2', 'overtaken': '1', 'overtaker_class': 'car', 'side': 'RIGHT', 'violations': ['OVERTAKE_IN_NO_OVERTAKE_ZONE'], 'details': ['zone: junction'], 'confidence': 1.0, 'speed_overtaker_kmph': None, 'speed_overtaken_kmph': None, 'direction': 'FORWARD'}]
+6) pass that enters the oncoming lane polygon
+[{'frame': 33, 'time_s': 1.32, 'overtaker': '2', 'overtaken': '1', 'overtaker_class': 'car', 'side': 'RIGHT', 'violations': ['WRONG_SIDE_OF_ROAD'], 'details': ['zone: oncoming'], 'confidence': 1.0, 'speed_overtaker_kmph': None, 'speed_overtaken_kmph': None, 'direction': 'FORWARD'}]
+7) cuts back in too soon -> UNSAFE_CUT_IN
+[{'frame': 33, 'time_s': 1.32, 'overtaker': '2', 'overtaken': '1', 'overtaker_class': 'car', 'side': 'RIGHT', 'violations': ['UNSAFE_CUT_IN'], 'details': [], 'confidence': 1.0, 'speed_overtaker_kmph': None, 'speed_overtaken_kmph': None, 'direction': 'FORWARD'}]
+8) left pass while car ahead turns right -> allowed
+[{'frame': 33, 'time_s': 1.32, 'overtaker': '2', 'overtaken': '1', 'overtaker_class': 'car', 'side': 'LEFT', 'violations': [], 'details': ['left pass allowed: vehicle ahead appears to be turning right'], 'confidence': 1.0, 'speed_overtaker_kmph': None, 'speed_overtaken_kmph': None, 'direction': 'FORWARD'}]
+ALL TESTS PASSED
+9) homography maps road patch corners to a rectangle
+10) ground-plane mode still flags a left pass
+[{'frame': 33, 'time_s': 1.32, 'overtaker': '2', 'overtaken': '1', 'overtaker_class': 'car', 'side': 'LEFT', 'violations': ['WRONG_SIDE_OVERTAKE'], 'details': [], 'confidence': 1.0, 'speed_overtaker_kmph': None, 'speed_overtaken_kmph': None, 'direction': 'FORWARD'}]
+11) broken track (ID switch) is stitched, overtake is still found
+ALL NEW TESTS PASSED
+12) gaps in a track are filled
+13) every event has a confidence; min_confidence filters
+[{'frame': 33, 'time_s': 1.32, 'overtaker': '2', 'overtaken': '1', 'overtaker_class': 'car', 'side': 'RIGHT', 'violations': [], 'details': [], 'confidence': 1.0, 'speed_overtaker_kmph': None, 'speed_overtaken_kmph': None, 'direction': 'FORWARD'}]
+14) speed estimate in ground-plane mode (slow 13.5 km/h, fast 27 km/h)
+[{'frame': 33, 'time_s': 1.32, 'overtaker': '2', 'overtaken': '1', 'overtaker_class': 'car', 'side': 'RIGHT', 'violations': [], 'details': [], 'confidence': 1.0, 'speed_overtaker_kmph': np.float64(27.0), 'speed_overtaken_kmph': np.float64(13.5), 'direction': 'FORWARD'}]
+ALL UPGRADE TESTS PASSED
+15) bike overtake with short overlap + tight gap is caught; same movement by a car is not
+[{'frame': 11, 'time_s': 0.44, 'overtaker': '2', 'overtaken': '1', 'overtaker_class': 'motorcycle', 'side': 'LEFT', 'violations': ['WRONG_SIDE_OVERTAKE'], 'details': [], 'confidence': 0.9, 'speed_overtaker_kmph': None, 'speed_overtaken_kmph': None, 'direction': 'FORWARD'}]
+16) lower confidence threshold for bikes
+ALL BIKE TESTS PASSED
+17) two-way road: overtakes detected in both forward and opposite directions
+Two-way detected events: [{'frame': 12, 'time_s': 0.48, 'overtaker': '4', 'overtaken': '3', 'overtaker_class': 'car', 'side': 'RIGHT', 'violations': [], 'details': [], 'confidence': 1.0, 'speed_overtaker_kmph': None, 'speed_overtaken_kmph': None, 'direction': 'OPPOSITE'}, {'frame': 25, 'time_s': 1.0, 'overtaker': '2', 'overtaken': '1', 'overtaker_class': 'car', 'side': 'RIGHT', 'violations': [], 'details': [], 'confidence': 1.0, 'speed_overtaker_kmph': None, 'speed_overtaken_kmph': None, 'direction': 'FORWARD'}]
+ALL TWO-WAY TESTS PASSED
+
+
+================================================================================
+>>> STEP 2: RUNNING BATCH EVALUATION (python evaluate.py --from_tracks)
+
+==============================================================================
+BATCH EVALUATION: 4 clips in data/labels/
+==============================================================================
+Clip             |  True |  Pred |   TP |   FP |   FN |   Prec | Recall |     F1 | LblAcc
+------------------------------------------------------------------------------
+good             |     6 |     4 |    4 |    0 |    2 | 100.0% |  66.7% |  80.0% | 100.0%
+goodboy          |    29 |    34 |   28 |    6 |    1 |  82.4% |  96.6% |  88.9% |  78.6%
+superb           |    25 |    31 |   24 |    7 |    1 |  77.4% |  96.0% |  85.7% |  95.8%
+traffic          |    17 |    16 |   15 |    1 |    2 |  93.8% |  88.2% |  90.9% |  86.7%
+------------------------------------------------------------------------------
+OVERALL          |    77 |    85 |   71 |   14 |    6 |  83.5% |  92.2% |  87.7% |  87.3%
+
+Confusion Matrix (Status):
+                 Pred LEGAL  Pred VIOLATION
+  True LEGAL             46               8
+  True VIOLATION          1              16
+==============================================================================
+
+
+
+================================================================================
+>>> STEP 3: RUNNING PIPELINE ON TRAFFIC CLIP (python main.py data/clips/traffic.mp4 --config config.json --reuse)
+1/4 Reusing saved tracks (skipping YOLO) ...
+    294 raw tracks {'car': 265, 'truck': 16, 'bus': 12}
+    265 tracks after joining broken ones
+2/4 Checking overtaking rules ...
+    26 overtakes found: 4 violations, 22 legal
+    frame 3: car #2 passed #11 on the RIGHT [FORWARD] -> LEGAL (confidence 100%)
+    frame 31: car #4 passed #11 on the RIGHT [FORWARD] -> LEGAL (confidence 100%)
+    frame 166: car #88 passed #137 on the RIGHT [FORWARD] -> LEGAL (confidence 100%)
+    frame 199: car #174 passed #207 on the RIGHT [FORWARD] -> LEGAL (confidence 100%)
+    frame 239: car #130 passed #207 on the RIGHT [FORWARD] -> LEGAL (confidence 100%)
+    frame 476: car #475 passed #474 on the RIGHT [DIR_2] -> UNSAFE_CUT_IN (confidence 100%)
+    frame 521: car #484 passed #508 on the RIGHT [FORWARD] -> LEGAL (confidence 100%)
+    frame 547: car #552 passed #508 on the RIGHT [FORWARD] -> LEGAL (confidence 100%)
+    frame 620: car #610 passed #672 on the RIGHT [FORWARD] -> LEGAL (confidence 100%)
+    frame 636: car #647 passed #715 on the RIGHT [FORWARD] -> LEGAL (confidence 100%)
+    frame 638: car #722 passed #734 on the RIGHT [FORWARD] -> LEGAL (confidence 100%)
+    frame 683: car #696 passed #734 on the RIGHT [FORWARD] -> LEGAL (confidence 100%)
+    frame 709: car #790 passed #780 on the RIGHT [FORWARD] -> LEGAL (confidence 100%)
+    frame 727: car #790 passed #734 on the RIGHT [FORWARD] -> UNSAFE_CUT_IN (confidence 100%)
+    frame 747: car #808 passed #823 on the RIGHT [FORWARD] -> LEGAL (confidence 100%)
+    frame 793: car #888 passed #871 on the RIGHT [FORWARD] -> LEGAL (confidence 100%)
+    frame 945: car #973 passed #1013 on the RIGHT [DIR_2] -> UNSAFE_CUT_IN (confidence 89%)
+    frame 1020: car #987 passed #1099 on the RIGHT [FORWARD] -> LEGAL (confidence 100%)
+    frame 1033: car #1103 passed #1112 on the RIGHT [FORWARD] -> LEGAL (confidence 100%)
+    frame 1071: car #1103 passed #1131 on the RIGHT [FORWARD] -> LEGAL (confidence 100%)
+    frame 1089: car #1112 passed #1150 on the RIGHT [FORWARD] -> LEGAL (confidence 100%)
+    frame 1135: car #1187 passed #1175 on the RIGHT [FORWARD] -> LEGAL (confidence 100%)
+    frame 1148: car #1238 passed #1175 on the RIGHT [FORWARD] -> LEGAL (confidence 100%)
+    frame 1310: car #1280 passed #1345 on the RIGHT [FORWARD] -> LEGAL (confidence 100%)
+    frame 1421: car #1416 passed #1465 on the RIGHT [FORWARD] -> UNSAFE_CUT_IN (confidence 96%)
+    frame 1445: car #1416 passed #1357 on the RIGHT [FORWARD] -> LEGAL (confidence 100%)
+3/4 Writing annotated video + snapshots ...
+4/4 Writing CSV + HTML report ...
+Done. Open: output\report.html (report) and output\annotated.mp4

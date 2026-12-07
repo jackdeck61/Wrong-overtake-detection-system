@@ -1,0 +1,56 @@
+[
+  {
+    "frame": 13,
+    "time_s": 0.43,
+    "overtaker": "4",
+    "overtaken": "6",
+    "side": "RIGHT",
+    "type": "legal",
+    "violations": []
+  },
+  {
+    "frame": 29,
+    "time_s": 0.97,
+    "overtaker": "74",
+    "overtaken": "54",
+    "side": "RIGHT",
+    "type": "legal",
+    "violations": []
+  },
+  {
+    "frame": 237,
+    "time_s": 7.9,
+    "overtaker": "419",
+    "overtaken": "460",
+    "side": "RIGHT",
+    "type": "legal",
+    "violations": []
+  },
+  {
+    "frame": 237,
+    "time_s": 7.9,
+    "overtaker": "419",
+    "overtaken": "553",
+    "side": "RIGHT",
+    "type": "legal",
+    "violations": []
+  },
+  {
+    "frame": 247,
+    "time_s": 8.23,
+    "overtaker": "484",
+    "overtaken": "419",
+    "side": "RIGHT",
+    "type": "legal",
+    "violations": []
+  },
+  {
+    "frame": 266,
+    "time_s": 8.87,
+    "overtaker": "541",
+    "overtaken": "481",
+    "side": "RIGHT",
+    "type": "legal",
+    "violations": []
+  }
+]

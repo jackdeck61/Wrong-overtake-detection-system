@@ -1,0 +1,78 @@
+{
+  "calibration_size": [
+    2160,
+    3840
+  ],
+  "directions": [
+    {
+      "name": "MAIN_FLYOVER",
+      "vector": [
+        [
+          1080.0,
+          3500.0
+        ],
+        [
+          1080.0,
+          500.0
+        ]
+      ],
+      "x_range": [
+        0,
+        1850
+      ]
+    }
+  ],
+  "directions_norm": [
+    {
+      "name": "MAIN_FLYOVER",
+      "vector": [
+        [
+          0.5,
+          0.9114583333333334
+        ],
+        [
+          0.5,
+          0.13020833333333334
+        ]
+      ],
+      "x_range": [
+        0.0,
+        0.8564814814814815
+      ]
+    }
+  ],
+  "direction": [
+    [
+      1080.0,
+      3500.0
+    ],
+    [
+      1080.0,
+      500.0
+    ]
+  ],
+  "direction_norm": [
+    [
+      0.5,
+      0.9114583333333334
+    ],
+    [
+      0.5,
+      0.13020833333333334
+    ]
+  ],
+  "center_line": [],
+  "center_line_norm": [],
+  "zones": [],
+  "zones_norm": [],
+  "drive_side": "left",
+  "line_type": "broken",
+  "two_way": false,
+  "lane_traffic": true,
+  "auto_direction": false,
+  "params": {
+    "min_track_time_s": 0.5,
+    "min_overlap_time_s": 0.4,
+    "min_confidence": 0.0
+  }
+}

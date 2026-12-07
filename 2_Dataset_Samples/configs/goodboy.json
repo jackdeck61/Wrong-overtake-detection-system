@@ -1,0 +1,70 @@
+{
+  "calibration_size": [
+    1280,
+    720
+  ],
+  "directions": [
+    {
+      "name": "URBAN_ROAD",
+      "vector": [
+        [
+          300.0,
+          200.0
+        ],
+        [
+          750.0,
+          420.0
+        ]
+      ]
+    }
+  ],
+  "directions_norm": [
+    {
+      "name": "URBAN_ROAD",
+      "vector": [
+        [
+          0.234375,
+          0.2777777777777778
+        ],
+        [
+          0.5859375,
+          0.5833333333333334
+        ]
+      ]
+    }
+  ],
+  "direction": [
+    [
+      300.0,
+      200.0
+    ],
+    [
+      750.0,
+      420.0
+    ]
+  ],
+  "direction_norm": [
+    [
+      0.234375,
+      0.2777777777777778
+    ],
+    [
+      0.5859375,
+      0.5833333333333334
+    ]
+  ],
+  "center_line": [],
+  "center_line_norm": [],
+  "zones": [],
+  "zones_norm": [],
+  "drive_side": "left",
+  "line_type": "broken",
+  "two_way": true,
+  "lane_traffic": false,
+  "auto_direction": false,
+  "params": {
+    "min_track_time_s": 0.5,
+    "min_overlap_time_s": 0.4,
+    "min_confidence": 0.0
+  }
+}

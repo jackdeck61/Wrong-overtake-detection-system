@@ -1,0 +1,183 @@
+[
+  {
+    "frame": 64,
+    "time_s": 2.56,
+    "overtaker": "7",
+    "overtaken": "11",
+    "side": "LEFT",
+    "type": "violation",
+    "violations": [
+      "WRONG_SIDE_OVERTAKE"
+    ]
+  },
+  {
+    "frame": 102,
+    "time_s": 4.08,
+    "overtaker": "116",
+    "overtaken": "131",
+    "side": "RIGHT",
+    "type": "legal",
+    "violations": []
+  },
+  {
+    "frame": 141,
+    "time_s": 5.64,
+    "overtaker": "51",
+    "overtaken": "157",
+    "side": "LEFT",
+    "type": "violation",
+    "violations": [
+      "WRONG_SIDE_OVERTAKE"
+    ]
+  },
+  {
+    "frame": 148,
+    "time_s": 5.92,
+    "overtaker": "147",
+    "overtaken": "158",
+    "side": "LEFT",
+    "type": "violation",
+    "violations": [
+      "WRONG_SIDE_OVERTAKE"
+    ]
+  },
+  {
+    "frame": 186,
+    "time_s": 7.44,
+    "overtaker": "184",
+    "overtaken": "147",
+    "side": "LEFT",
+    "type": "violation",
+    "violations": [
+      "WRONG_SIDE_OVERTAKE"
+    ]
+  },
+  {
+    "frame": 216,
+    "time_s": 8.64,
+    "overtaker": "51",
+    "overtaken": "160",
+    "side": "LEFT",
+    "type": "violation",
+    "violations": [
+      "WRONG_SIDE_OVERTAKE"
+    ]
+  },
+  {
+    "frame": 217,
+    "time_s": 8.68,
+    "overtaker": "131",
+    "overtaken": "82",
+    "side": "LEFT",
+    "type": "violation",
+    "violations": [
+      "WRONG_SIDE_OVERTAKE"
+    ]
+  },
+  {
+    "frame": 237,
+    "time_s": 9.48,
+    "overtaker": "271",
+    "overtaken": "32",
+    "side": "LEFT",
+    "type": "violation",
+    "violations": [
+      "WRONG_SIDE_OVERTAKE"
+    ]
+  },
+  {
+    "frame": 238,
+    "time_s": 9.52,
+    "overtaker": "184",
+    "overtaken": "131",
+    "side": "LEFT",
+    "type": "violation",
+    "violations": [
+      "WRONG_SIDE_OVERTAKE"
+    ]
+  },
+  {
+    "frame": 239,
+    "time_s": 9.56,
+    "overtaker": "271",
+    "overtaken": "2",
+    "side": "LEFT",
+    "type": "violation",
+    "violations": [
+      "WRONG_SIDE_OVERTAKE"
+    ]
+  },
+  {
+    "frame": 258,
+    "time_s": 10.32,
+    "overtaker": "216",
+    "overtaken": "158",
+    "side": "LEFT",
+    "type": "violation",
+    "violations": [
+      "WRONG_SIDE_OVERTAKE"
+    ]
+  },
+  {
+    "frame": 267,
+    "time_s": 10.68,
+    "overtaker": "184",
+    "overtaken": "215",
+    "side": "LEFT",
+    "type": "violation",
+    "violations": [
+      "WRONG_SIDE_OVERTAKE"
+    ]
+  },
+  {
+    "frame": 275,
+    "time_s": 11.0,
+    "overtaker": "295",
+    "overtaken": "32",
+    "side": "LEFT",
+    "type": "violation",
+    "violations": [
+      "WRONG_SIDE_OVERTAKE"
+    ]
+  },
+  {
+    "frame": 299,
+    "time_s": 11.96,
+    "overtaker": "329",
+    "overtaken": "269",
+    "side": "LEFT",
+    "type": "violation",
+    "violations": [
+      "WRONG_SIDE_OVERTAKE"
+    ]
+  },
+  {
+    "frame": 375,
+    "time_s": 15.0,
+    "overtaker": "429",
+    "overtaken": "329",
+    "side": "LEFT",
+    "type": "violation",
+    "violations": [
+      "WRONG_SIDE_OVERTAKE"
+    ]
+  },
+  {
+    "frame": 460,
+    "time_s": 18.4,
+    "overtaker": "271",
+    "overtaken": "508",
+    "side": "RIGHT",
+    "type": "legal",
+    "violations": []
+  },
+  {
+    "frame": 465,
+    "time_s": 18.6,
+    "overtaker": "552",
+    "overtaken": "536",
+    "side": "RIGHT",
+    "type": "legal",
+    "violations": []
+  }
+]
